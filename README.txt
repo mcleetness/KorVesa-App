@@ -18,7 +18,7 @@ KEEP YOUR DATA AS A FILE ON THIS COMPUTER (recommended)
 
 WHAT'S IN THIS VERSION
   1. Database      search everything, hand-edit records (validated against the
-                   40kdc schemas), mark records verified, Shadowsun's Analysis,
+                   40kdc schemas), mark records verified, Strategic Analysis,
                    official wording, review queue, change log
   2. Codex & Rules faction codexes (army rules, detachments with enhancements
                    and stratagems, datasheets), core rules, mission matrix,
@@ -26,7 +26,7 @@ WHAT'S IN THIS VERSION
   3. Army Builder  lists by faction, live legality checks (points, DP, copy
                    limits, Warlord, enhancements, leaders, wargear), imports
                    from ListForge / GW app / NewRecruit / .rosz / YellowScribe,
-                   share codes, Army sheet and Farsight's Analysis
+                   share codes, Army sheet and Tactical Analysis
   4-5.             Mathhammer and In-Game come next
 
 PHONES AND TABLETS
