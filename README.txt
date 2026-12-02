@@ -30,8 +30,8 @@ WHAT'S IN THIS VERSION
   4-5.             Mathhammer and In-Game come next
 
 PHONES AND TABLETS
-  Publish the korvesa-web folder with GitHub Desktop (see the steps Claude
-  gave you), then open https://<your-username>.github.io/korvesa/ and use
+  The phone version lives in the Kor'Vesa\Korvesa folder, published with
+  GitHub Desktop. Open https://mcleetness.github.io/Korvesa/ and use
   "Add to Home Screen" (Safari) / "Install app" (Chrome). To copy your data
   across: Data & Sync > Import data file > pick korvesa-data.json > Replace.
   Your lists travel in the same file.
@@ -40,7 +40,6 @@ FILES
   KorVesa.html        the whole app, including the base data
   Open KorVesa.bat    opens it in an Edge app window
   yellowscribe-relay\ optional helper for typing YellowScribe codes
-  source\             the app's source code (needed to keep building it)
 
 Base data: 40kdc-data (11th edition, Munitorum Field Manual 14 Oct 2026).
 Powered by 40kdc-data - https://40kdc.alpacasoft.dev
